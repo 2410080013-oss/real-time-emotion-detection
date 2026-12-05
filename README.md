@@ -1,144 +1,61 @@
-\# Real-Time Facial Expression Detection Using Deep Learning
+# Real-Time Facial Expression Detection
 
+A computer vision and deep learning project that detects facial expressions from a live camera feed.
 
+## Overview
 
-A real-time computer vision application that uses a webcam to detect a person's facial expression and display the predicted expression on the screen.
+This project uses a Convolutional Neural Network (CNN) to recognize facial expressions from facial images and display the predicted expression.
 
+## Technologies Used
 
+- Python
+- TensorFlow
+- Keras
+- OpenCV
+- CNN
+- FER-2013 dataset
 
-\## Features
+## Features
 
+- Real-time face detection
+- Facial expression classification
+- Webcam-based prediction
+- Deep learning model integration
 
+## How It Works
 
-\- Real-time webcam detection
+1. Capture frames from a webcam.
+2. Detect faces using OpenCV.
+3. Preprocess the detected face.
+4. Pass the face image to the trained CNN model.
+5. Display the predicted facial expression.
 
-\- Automatic face detection
+## Run Locally
 
-\- Facial expression recognition
+Clone the repository:
 
-\- Displays the predicted expression and confidence
+```bash
+git clone https://github.com/2410080013-oss/real-time-emotion-detection.git
+```
 
-\- Supports 7 facial expressions:
+Open the project folder:
 
-&#x20; - Angry
+```bash
+cd real-time-emotion-detection
+```
 
-&#x20; - Disgust
+Install dependencies using the project's requirements file, if available:
 
-&#x20; - Fear
+```bash
+pip install -r requirements.txt
+```
 
-&#x20; - Happy
+Run the main Python script according to the project's entry-point file.
 
-&#x20; - Sad
+## Author
 
-&#x20; - Surprise
+**Sarayu Channa**
 
-&#x20; - Neutral
-
-\- Uses a pretrained deep learning facial-expression model
-
-\- Built with Python, TensorFlow and OpenCV
-
-
-
-\## How It Works
-
-
-
-The application follows this pipeline:
-
-
-
-Webcam
-
-↓
-
-Face Detection
-
-↓
-
-Face Cropping
-
-↓
-
-Grayscale Conversion
-
-↓
-
-48 × 48 Image
-
-↓
-
-Deep Learning Model
-
-↓
-
-Expression Prediction
-
-↓
-
-Expression + Confidence on Screen
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- TensorFlow
-
-\- Keras
-
-\- OpenCV
-
-\- NumPy
-
-\- FER-2013 dataset
-
-\- Pretrained facial-expression model
-
-
-
-\## Project Structure
-
-
-
-```text
-
-real-time-emotion-detection/
-
-│
-
-├── dataset/
-
-│   └── FER-2013 dataset
-
-│
-
-├── models/
-
-│   └── facial\_expression\_model\_weights.h5
-
-│
-
-├── results/
-
-│
-
-├── src/
-
-│   ├── train.py
-
-│   ├── evaluate.py
-
-│   └── realtime.py
-
-│
-
-├── .gitignore
-
-├── requirements.txt
-
-└── README.md
+- [GitHub](https://github.com/2410080013-oss)
+- [LinkedIn](https://www.linkedin.com/in/sarayu-channa-539260369/)
 
